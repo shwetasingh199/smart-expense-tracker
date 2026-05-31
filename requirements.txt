@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+pymongo
+bcrypt
+pyjwt
+python-dotenv
+streamlit-option-menu
+streamlit-extras
+openpyxl
